@@ -126,7 +126,7 @@ Notebooks were developed on Google Colab (A100 GPU). Recommended order:
 @article{coalition_gnn_2026,
   title   = {Predicting International Coalition Formation with Relational Graph Neural Networks: A Temporal Heterogeneous Approach with Rich Pooling},
   author  = {Kutsal, Mücahit},
-  journal = {Expert Systems with Applications (under review)},
+  journal = {},
   year    = {2026}
 }
 ```
