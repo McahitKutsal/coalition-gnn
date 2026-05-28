@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or refer to the underlying research, please cite both the software and the paper as below."
+title: "coalition-gnn: Predicting International Coalition Formation with Relational Graph Neural Networks"
+authors:
+  - family-names: "Kutsal"
+    given-names: "Mücahit"
+version: "1.0.0"
+date-released: "2026-05-28"
+license: MIT
+keywords:
+  - graph-neural-networks
+  - coalition-formation
+  - international-relations
+  - relational-gcn
+  - temporal-graphs
+  - rich-pooling
+preferred-citation:
+  type: article
+  title: "Predicting International Coalition Formation with Relational Graph Neural Networks: A Temporal Heterogeneous Approach with Rich Pooling"
+  authors:
+    - family-names: "Kutsal"
+      given-names: "Mücahit"
+  journal: "Expert Systems with Applications"
+  year: 2026
+  status: "in-preparation"
