@@ -126,7 +126,7 @@ Notebooks were developed on Google Colab (A100 GPU). Recommended order:
 @article{coalition_gnn_2026,
   title   = {Predicting International Coalition Formation with Relational Graph Neural Networks:
              A Temporal Heterogeneous Approach with Rich Pooling},
-  author  = {TBD},
+  author  = {Kutsal, Mücahit},
   journal = {Expert Systems with Applications (under review)},
   year    = {2026}
 }
@@ -134,4 +134,6 @@ Notebooks were developed on Google Colab (A100 GPU). Recommended order:
 
 ## License
 
-TBD.
+This project is released under the MIT License. See [LICENSE](LICENSE) for the full text.
+
+Copyright (c) 2026 Mücahit Kutsal.
